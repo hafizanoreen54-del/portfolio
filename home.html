@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Noreen Fatima | Portfolio</title>
+
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- jQuery -->
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+<style>
+
+/* ================= GLOBAL ================= */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  color: white;
+  overflow-x: hidden;
+}
+
+/* BALANCED BACKGROUND */
+body::before {
+  content: "";
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, #0f0f0f, #1f1f1f, #ff8c00);
+  z-index: -1;
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+  background: rgba(0,0,0,0.7) !important;
+}
+
+.navbar-brand {
+  color: #ffcc00 !important;
+  font-weight: bold;
+}
+
+/* ================= HOME ================= */
+header {
+  text-align: center;
+  padding: 150px 20px 100px;
+}
+
+header h1 span {
+  color: #ffcc00;
+}
+
+/* BUTTON */
+.btn-custom {
+  background: linear-gradient(45deg, #ff8c00, #ffcc00);
+  color: black;
+  border: none;
+  box-shadow: 0 0 15px #ffcc00;
+}
+
+.btn-custom:hover {
+  transform: scale(1.05);
+}
+
+/* ================= SECTIONS ================= */
+section {
+  padding: 70px 0;
+}
+
+/* ================= ABOUT ================= */
+#about img {
+  width: 100%;
+  max-width: 300px;
+  border-radius: 20px;
+  box-shadow: 0 0 20px #ffcc00;
+  transition: 0.4s;
+}
+
+#about img:hover {
+  transform: scale(1.05);
+}
+
+#about h2 {
+  color: #ffcc00;
+  margin-bottom: 15px;
+}
+
+#about p {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: #ddd;
+}
+
+#about .col-md-7 {
+  background: rgba(255,255,255,0.05);
+  padding: 20px;
+  border-radius: 15px;
+}
+
+/* ================= SKILLS ================= */
+.skill-table {
+  width: 80%;
+  margin: auto;
+  border-collapse: collapse;
+  background: rgba(255,255,255,0.05);
+}
+
+.skill-table th, .skill-table td {
+  padding: 15px;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.progress {
+  height: 12px;
+  background: #333;
+  border-radius: 10px;
+}
+
+.progress-bar {
+  width: 0;
+  background: linear-gradient(90deg, #ff8c00, #ffcc00);
+  transition: 1.5s;
+}
+
+/* ================= PROJECTS ================= */
+.project-card {
+  transition: 0.3s;
+  background: rgba(255,255,255,0.08);
+  border-radius: 12px;
+}
+
+.project-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 20px #ffcc00;
+}
+
+/* ================= CONTACT ================= */
+.form-control {
+  border-radius: 10px;
+}
+
+/* ================= FOOTER ================= */
+footer {
+  background: rgba(0,0,0,0.8);
+  text-align: center;
+  padding: 15px;
+  color: #ffcc00;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+<div class="container">
+<a class="navbar-brand" href="#">Noreen Portfolio</a>
+
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="nav">
+<ul class="navbar-nav ms-auto">
+<li><a class="nav-link" href="#home">Home</a></li>
+<li><a class="nav-link" href="#about">About</a></li>
+<li><a class="nav-link" href="#skills">Skills</a></li>
+<li><a class="nav-link" href="#projects">Projects</a></li>
+<li><a class="nav-link" href="#contact">Contact</a></li>
+</ul>
+</div>
+</div>
+</nav>
+
+<!-- HOME -->
+<header id="home">
+<h1>Hi, I'm <span>Noreen Fatima</span></h1>
+<p>Creative Web Developer | Frontend Designer</p>
+<button class="btn btn-custom mt-3">Explore My Work</button>
+</header>
+
+<!-- ABOUT -->
+<section id="about" class="container">
+<div class="row align-items-center">
+
+<div class="col-md-5 text-center">
+<img src="me.jpeg" class="img-fluid">
+</div>
+
+<div class="col-md-7">
+<h2>About Me</h2>
+<p>
+Hello! I'm <b>Noreen Fatima</b>, a passionate and creative web developer who enjoys building modern, responsive and user-friendly websites.
+
+I have strong skills in HTML, CSS, JavaScript and jQuery, and I continuously work on improving my frontend development abilities. I love turning ideas into real-world projects with clean design and smooth user experience.
+
+My goal is to become a professional full-stack developer and create impactful digital solutions that solve real problems.
+</p>
+</div>
+
+</div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+<div class="container text-center">
+<h2>My Skills</h2>
+
+<table class="skill-table">
+
+<tr>
+<th>Skill</th>
+<th>Level</th>
+<th>Percentage</th>
+</tr>
+
+<tr>
+<td>HTML</td>
+<td><div class="progress"><div class="progress-bar" data-width="95%"></div></div></td>
+<td>95%</td>
+</tr>
+
+<tr>
+<td>CSS</td>
+<td><div class="progress"><div class="progress-bar" data-width="90%"></div></div></td>
+<td>90%</td>
+</tr>
+
+<tr>
+<td>JavaScript</td>
+<td><div class="progress"><div class="progress-bar" data-width="85%"></div></div></td>
+<td>85%</td>
+</tr>
+
+<tr>
+<td>jQuery</td>
+<td><div class="progress"><div class="progress-bar" data-width="80%"></div></div></td>
+<td>80%</td>
+</tr>
+
+</table>
+
+</div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+<div class="container text-center">
+<h2>My Projects</h2>
+
+<div class="row g-4 mt-3">
+
+<div class="col-md-4">
+<div class="card project-card">
+<img src="company p1.png" class="card-img-top">
+<div class="card-body">
+<h5>Company Website</h5>
+<p>A responsive website built using HTML, CSS and Bootstrap.</p>
+</div>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card project-card">
+<img src="restaurant p2.png" class="card-img-top">
+<div class="card-body">
+<h5>Restaurant Website</h5>
+<p>A modern UI restaurant website with menu and contact section.</p>
+</div>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card project-card">
+<img src="cafe p3.png" class="card-img-top">
+<div class="card-body">
+<h5>Cafe Website</h5>
+<p>A stylish cafe website created using WordPress.</p>
+</div>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="container">
+<h2 class="text-center mb-4">Contact Me</h2>
+
+<form class="col-md-8 mx-auto">
+
+<input type="text" class="form-control mb-3" placeholder="Your Name" required>
+<input type="email" class="form-control mb-3" placeholder="Your Email" required>
+<textarea class="form-control mb-3" rows="4" placeholder="Your Message" required></textarea>
+
+<button type="submit" class="btn btn-custom w-100">Send Message</button>
+
+</form>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+<p>© 2026 Noreen Fatima | Designed & Developed by Me</p>
+</footer>
+
+<!-- Bootstrap -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- jQuery -->
+<script>
+$(window).on("scroll", function(){
+
+  let skillTop = $("#skills").offset().top;
+  let scroll = $(window).scrollTop();
+
+  if(scroll > skillTop - 400){
+    $(".progress-bar").each(function(){
+      let width = $(this).data("width");
+      $(this).css("width", width);
+    });
+  }
+
+});
+
+$("form").on("submit", function(e){
+  e.preventDefault();
+  alert("Message Sent Successfully");
+});
+</script>
+
+</body>
+</html>
